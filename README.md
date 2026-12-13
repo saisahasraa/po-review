@@ -68,7 +68,7 @@ The rule runs in **recommend mode**. Every PO enters the operator queue with the
 npm install
 cp .env.example .env.local   # add your Gemini key
 npm run dev                  # http://localhost:3000
-npm test                     # logic tests (vitest)
+npm test
 ```
 
 ## Deploy (Vercel)
